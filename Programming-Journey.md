@@ -1,7 +1,7 @@
 _Welcome to the Python-Musings wiki!_
 
 ## Background
-Organizing content I have on Python and new things I am learning in Python/ Some topics I would like to write about:
+Organizing content I have on Python and new things I am learning in Python. Some topics I would like to write about:
 
 1. Language Semantics like Type System,
 2. Python 2 vs Python 3.
