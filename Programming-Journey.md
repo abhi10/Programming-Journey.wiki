@@ -1,4 +1,4 @@
-Welcome to the Python-Musings wiki!
+_Welcome to the Python-Musings wiki!_
 
 ## Background
 Organizing content I have on Python and new things I am learning in Python/ Some topics I would like to write about:
